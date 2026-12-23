@@ -17,9 +17,9 @@ NuefiGetEfiTable(
 {
 	for (UINTN i = 0; i < SystemTable->NumberOfTableEntries; ++i)
 	{
-		EFI_CONFIGURATION_TABLE* table = &SystemTable->ConfigurationTable[i];
-		if (NuefiIsMemoryEqual(Guid, &table->VendorGuid, sizeof(EFI_GUID)))
-			return table->VendorTable;
+		EFI_CONFIGURATION_TABLE* Table = &SystemTable->ConfigurationTable[i];
+		if (NuefiIsMemoryEqual(Guid, &Table->VendorGuid, sizeof(EFI_GUID)))
+			return Table->VendorTable;
 	}
 	return NULL;
 }
