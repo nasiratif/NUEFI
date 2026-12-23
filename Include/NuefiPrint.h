@@ -13,21 +13,25 @@
 #include "NuefiStringUtils.h"
 
 VOID
+EFIAPI
 NuefiPrintI32(
 	IN EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL* ConOut, 
 	IN INT32 Value);
 
 VOID
+EFIAPI
 NuefiPrintU32(
 	IN EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL* ConOut,
 	IN UINT32 Value);
 
 VOID
+EFIAPI
 NuefiPrintFloat(
 	IN EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL* ConOut,
 	IN float Value);
 
 VOID
+EFIAPI
 NuefiPrintHex(
 	IN EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL* ConOut,
 	IN UINTN Value);

@@ -12,16 +12,19 @@
 #include "NuefiCommon.h"
 
 EFI_HANDLE
+EFIAPI
 NuefiGetDeviceHandle(
 	IN EFI_BOOT_SERVICES* BootServices,
 	IN EFI_HANDLE ImageHandle);
 
-CHAR16* 
+CHAR16*
+EFIAPI
 NuefiGetImageFilePath(
 	IN EFI_BOOT_SERVICES* BootServices,
 	IN EFI_HANDLE ImageHandle);
 
-CHAR16* 
+CHAR16*
+EFIAPI
 NuefiGetImageFilePathFromProtocol(
 	IN EFI_LOADED_IMAGE_PROTOCOL* LoadedImage);
 
